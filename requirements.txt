@@ -1,0 +1,5 @@
+pyglet==2.1.13
+numpy==2.0.2
+networkx==3.2.1
+Pillow==11.3.0
+PyOpenGL==3.1.10
